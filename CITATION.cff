@@ -1,12 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below."
-title: "Vector control and malaria infection in children aged 6–59 months in sub-Saharan Africa: analysis code"
+message: "If you use this code or these results, please cite them as below."
+title: "Vector control and malaria infection in children aged 6–59 months in sub-Saharan Africa: analysis code and aggregated results"
+abstract: "Code and aggregated results for a pooled machine learning and doubly robust analysis of 76 Demographic and Health and Malaria Indicator Surveys (26 sub-Saharan African countries, 2006–24, 382 482 children aged 6–59 months) examining insecticide-treated nets, indoor residual spraying and malaria RDT positivity. No DHS microdata are included."
 authors:
-  - family-names: "[Surname]"
-    given-names: "[Given names]"
-    affiliation: "[Affiliation]"
-version: 1.0.0
-date-released: 2026-11-26
+  - family-names: "Gmayinaam"
+    given-names: "Vincent Uwumboriyhie"
+version: 1.0.1
+date-released: 2026-11-27
 license: MIT
 repository-code: "https://github.com/VincentUwumboriyhieGmayinaam/malaria-vector-control-ssa"
-keywords: [malaria, insecticide-treated nets, indoor residual spraying, machine learning, doubly robust, DHS, MIS, sub-Saharan Africa]
+keywords:
+  - malaria
+  - insecticide-treated nets
+  - indoor residual spraying
+  - machine learning
+  - doubly robust estimation
+  - Demographic and Health Surveys
+  - Malaria Indicator Surveys
+  - sub-Saharan Africa

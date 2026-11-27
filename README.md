@@ -2,7 +2,7 @@
 
 Code and aggregated results for:
 
-> **Malaria infection and vector control in children aged 6–59 months in 26 sub-Saharan African countries: a machine learning and doubly robust analysis of 76 national household surveys, 2006–24.** [Authors]. Manuscript in preparation for *The Lancet Global Health*.
+> **Malaria infection and vector control in children aged 6–59 months in 26 sub-Saharan African countries: a machine learning and doubly robust analysis of 76 national household surveys, 2006–24.** Gmayinaam VU, et al. Manuscript in preparation for *The Lancet Global Health*.
 
 The study pools 76 Demographic and Health Surveys (DHS) and Malaria Indicator Surveys (MIS) from 26 countries (382 482 children tested by rapid diagnostic test). It has two aims:
 
@@ -76,4 +76,4 @@ Code: MIT (see `LICENSE`). Aggregated results and figures: CC BY 4.0. DHS/MIS da
 
 ## Contact
 
-[Corresponding author name, institution, email]
+Vincent Uwumboriyhie Gmayinaam — please open an issue in this repository for questions about the code.
