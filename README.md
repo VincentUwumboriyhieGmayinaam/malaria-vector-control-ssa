@@ -1,5 +1,7 @@
 # Vector control and malaria infection in children aged 6–59 months in sub-Saharan Africa
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24594841.svg)](https://doi.org/10.5281/zenodo.24594841)
+
 Code and aggregated results for:
 
 > **Malaria infection and vector control in children aged 6–59 months in 26 sub-Saharan African countries: a machine learning and doubly robust analysis of 76 national household surveys, 2006–24.** Gmayinaam VU, et al. Manuscript in preparation for *The Lancet Global Health*.
@@ -68,7 +70,7 @@ Run steps 6 onwards with `02_analysis` as the working directory if your Python d
 
 ## Citation
 
-See `CITATION.cff`. Please also cite the DHS Program and the Malaria Atlas Project when using these methods with their data.
+Gmayinaam VU. Vector control and malaria infection in children aged 6–59 months in sub-Saharan Africa: analysis code and aggregated results. Zenodo; 2026. https://doi.org/10.5281/zenodo.24594841 (all versions; v1.0.1: https://doi.org/10.5281/zenodo.24594842). See also `CITATION.cff`. Please also cite the DHS Program and the Malaria Atlas Project when using these methods with their data.
 
 ## Licence
 
