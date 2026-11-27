@@ -1,0 +1,57 @@
+lightgbm tuning rows 95778
+lightgbm best {'params': {'learning_rate': 0.0219611723219743, 'num_leaves': 28, 'min_child_samples': 53, 'subsample': 0.7104581495621758, 'colsample_bytree': 0.4674883170540729, 'reg_lambda': 1.8942653715455, 'reg_alpha': 0.0024240847417066834, 'n_estimators': 636}, 'inner_cv_logloss': 0.38383155625480175, 'inner_cv_auc': 0.8661523903447955, 'default_logloss': 0.38577808190572194, 'default_auc': 0.8648112173238752, 'n_trials': 30, 'secs': 267}
+xgboost tuning rows 95778
+xgboost best {'params': {'learning_rate': 0.02012995600267592, 'max_depth': 7, 'min_child_weight': 1.8650146848311873, 'subsample': 0.5939564586575845, 'colsample_bytree': 0.7705983815915488, 'reg_lambda': 4.0039007721528765, 'reg_alpha': 0.2836259248265148, 'gamma': 0.0025694584317341447, 'n_estimators': 449}, 'inner_cv_logloss': 0.38380802671114606, 'inner_cv_auc': 0.8664767316038738, 'default_logloss': 0.38494550188382465, 'default_auc': 0.8653564232873583, 'n_trials': 25, 'secs': 696}
+catboost tuning rows 95778
+catboost best {'params': {'learning_rate': 0.0405905141471719, 'depth': 6, 'l2_leaf_reg': 27.67737087271382, 'bagging_temperature': 0.8512864788309334, 'random_strength': 1.3089518227649408, 'n_estimators': 767}, 'inner_cv_logloss': 0.3833275750651058, 'inner_cv_auc': 0.8668418948408263, 'default_logloss': 0.38571616084848803, 'default_auc': 0.8647841684756878, 'n_trials': 15, 'secs': 604}
+logistic tuning rows 95778
+logistic best {'params': {'C': 8.063840196432071}, 'inner_cv_logloss': 0.40720499183533376, 'inner_cv_auc': 0.8462180441245007, 'default_logloss': 0.40722414844296956, 'default_auc': 0.8462079116017261, 'n_trials': 10, 'secs': 27}
+elasticnet tuning rows 95778
+elasticnet best {'params': {'C': 0.1, 'l1_ratio': 0.5}, 'inner_cv_logloss': 0.4071669812683755, 'inner_cv_auc': 0.8461983874163207, 'default_logloss': 0.4071669812683755, 'default_auc': 0.8461983874163207, 'n_trials': 10, 'secs': 87}
+rf tuning rows 95778
+rf best {'params': {'min_samples_leaf': 11, 'max_features': 0.2847862139992482, 'max_samples': 0.647124411634514, 'max_depth': None}, 'inner_cv_logloss': 0.39086326577855424, 'inner_cv_auc': 0.8616906540232891, 'default_logloss': 0.40092583781160945, 'default_auc': 0.8553080672424338, 'n_trials': 15, 'secs': 658}
+mlp tuning rows 95778
+mlp best {'params': {'hidden': '128-64-32', 'alpha': 0.0016197883531840183, 'learning_rate_init': 0.00010081935394326382, 'batch_size': 512}, 'inner_cv_logloss': 0.39880537459222, 'inner_cv_auc': 0.8550394880634552, 'default_logloss': 0.4040372576785467, 'default_auc': 0.8525609133040426, 'n_trials': 15, 'secs': 218}
+logistic fold 0 9 s
+logistic fold 1 18 s
+logistic fold 2 26 s
+logistic fold 3 35 s
+logistic fold 4 44 s
+logistic done 52 s
+elasticnet fold 0 30 s
+elasticnet fold 1 60 s
+elasticnet fold 2 86 s
+elasticnet fold 3 120 s
+elasticnet fold 4 147 s
+elasticnet done 164 s
+lightgbm fold 0 14 s
+lightgbm fold 1 27 s
+lightgbm fold 2 41 s
+lightgbm fold 3 54 s
+lightgbm fold 4 67 s
+lightgbm done 79 s
+xgboost fold 0 17 s
+xgboost fold 1 34 s
+xgboost fold 2 50 s
+xgboost fold 3 66 s
+xgboost fold 4 82 s
+xgboost done 95 s
+catboost fold 0 105 s
+catboost fold 1 214 s
+catboost fold 2 314 s
+catboost fold 3 412 s
+catboost fold 4 510 s
+catboost done 588 s
+rf fold 0 168 s
+rf fold 1 333 s
+rf fold 2 496 s
+rf fold 3 659 s
+rf fold 4 826 s
+rf done 939 s
+mlp fold 0 29 s
+mlp fold 1 67 s
+mlp fold 2 100 s
+mlp fold 3 125 s
+mlp fold 4 155 s
+mlp done 191 s
+ALLDONE

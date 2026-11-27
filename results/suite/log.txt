@@ -1,0 +1,43 @@
+logistic fold 0 10 s
+logistic fold 1 18 s
+logistic fold 2 27 s
+logistic fold 3 35 s
+logistic fold 4 45 s
+logistic done 51 s
+elasticnet fold 0 30 s
+elasticnet fold 1 59 s
+elasticnet fold 2 84 s
+elasticnet fold 3 115 s
+elasticnet fold 4 141 s
+elasticnet done 157 s
+lightgbm fold 0 17 s
+lightgbm fold 1 34 s
+lightgbm fold 2 51 s
+lightgbm fold 3 69 s
+lightgbm fold 4 87 s
+lightgbm done 103 s
+xgboost fold 0 20 s
+xgboost fold 1 38 s
+xgboost fold 2 83 s
+xgboost fold 3 103 s
+xgboost fold 4 123 s
+xgboost done 139 s
+catboost fold 0 103 s
+catboost fold 1 208 s
+catboost fold 2 313 s
+catboost fold 3 414 s
+catboost fold 4 514 s
+catboost done 595 s
+rf fold 0 38 s
+rf fold 1 76 s
+rf fold 2 111 s
+rf fold 3 146 s
+rf fold 4 182 s
+rf done 208 s
+mlp fold 0 27 s
+mlp fold 1 45 s
+mlp fold 2 65 s
+mlp fold 3 89 s
+mlp fold 4 104 s
+mlp done 120 s
+ALLDONE

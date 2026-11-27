@@ -1,0 +1,44 @@
+treatment,subgroup,level,n,n_clusters,treated_pct,risk_treated,risk_untreated,rd_pp,rd_lo,rd_hi,rr,rr_lo,rr_hi,protective_efficacy_pct
+Child slept under ITN,overall,all,382482,28406,52.8,23.6,25.09,-1.49,-1.86,-1.12,0.941,0.926,0.955,5.9
+Child slept under ITN,pfpr2000_tertile,low,116732,9229,49.9,7.25,8.33,-1.08,-1.57,-0.59,0.871,0.818,0.926,12.9
+Child slept under ITN,pfpr2000_tertile,medium,116751,8244,51.7,23.22,24.94,-1.72,-2.42,-1.02,0.931,0.904,0.959,6.9
+Child slept under ITN,pfpr2000_tertile,high,116659,8480,54.8,40.58,42.27,-1.69,-2.48,-0.91,0.96,0.942,0.978,4.0
+Child slept under ITN,age_group,6-23 m,125672,27010,55.6,18.33,20.1,-1.76,-2.31,-1.22,0.912,0.887,0.938,8.8
+Child slept under ITN,age_group,24-59 m,256810,28224,51.4,26.2,27.56,-1.36,-1.8,-0.91,0.951,0.935,0.967,4.9
+Child slept under ITN,wealth_quintile,1.0,98399,14194,51.4,32.47,34.85,-2.37,-3.17,-1.58,0.932,0.91,0.954,6.8
+Child slept under ITN,wealth_quintile,2.0,85363,16839,54.9,30.29,31.81,-1.52,-2.41,-0.63,0.952,0.925,0.98,4.8
+Child slept under ITN,wealth_quintile,3.0,77276,17597,55.2,24.78,26.93,-2.15,-2.97,-1.32,0.92,0.892,0.95,8.0
+Child slept under ITN,wealth_quintile,4.0,65928,16262,52.5,16.94,17.87,-0.93,-1.67,-0.19,0.948,0.909,0.989,5.2
+Child slept under ITN,wealth_quintile,5.0,53297,11184,48.5,7.08,7.18,-0.1,-0.69,0.49,0.986,0.908,1.071,1.4
+Child slept under ITN,residence,rural,270738,17896,55.4,28.83,30.52,-1.7,-2.17,-1.22,0.944,0.929,0.96,5.6
+Child slept under ITN,residence,urban,111162,10488,46.6,11.41,12.4,-0.99,-1.52,-0.46,0.92,0.88,0.963,8.0
+Child slept under ITN,period,2006-10,30470,2236,39.9,37.58,40.18,-2.6,-4.03,-1.17,0.935,0.901,0.971,6.5
+Child slept under ITN,period,2011-15,137500,9812,54.2,23.4,24.86,-1.46,-2.08,-0.84,0.941,0.917,0.966,5.9
+Child slept under ITN,period,2016-19,116244,8549,56.8,21.53,23.01,-1.47,-2.09,-0.85,0.936,0.91,0.962,6.4
+Child slept under ITN,period,2020-24,98268,7809,50.0,21.92,23.12,-1.2,-1.98,-0.43,0.948,0.916,0.981,5.2
+Child slept under ITN,country,Angola,17827,1606,21.0,12.87,16.36,-3.49,-5.3,-1.68,0.787,0.69,0.896,21.3
+Child slept under ITN,country,Benin,9832,1293,75.6,31.24,34.97,-3.73,-6.23,-1.23,0.893,0.83,0.961,10.7
+Child slept under ITN,country,Burkina Faso,23125,1583,61.1,47.21,48.11,-0.91,-2.39,0.58,0.981,0.951,1.012,1.9
+Child slept under ITN,country,Burundi,8988,754,45.0,25.78,30.39,-4.61,-6.59,-2.63,0.848,0.79,0.911,15.2
+Child slept under ITN,country,Cameroon,8718,865,58.7,23.4,26.75,-3.34,-6.1,-0.59,0.875,0.786,0.975,12.5
+Child slept under ITN,country,Congo Democratic Republic,18656,1311,56.1,30.08,34.73,-4.66,-7.06,-2.26,0.866,0.804,0.932,13.4
+Child slept under ITN,country,Cote d'Ivoire,8151,887,50.5,37.0,39.58,-2.58,-5.09,-0.07,0.935,0.875,0.998,6.5
+Child slept under ITN,country,Gabon,5567,390,18.3,9.97,10.81,-0.84,-4.91,3.22,0.922,0.616,1.38,7.8
+Child slept under ITN,country,Gambia,6559,559,46.9,0.74,2.01,-1.27,-1.98,-0.56,0.366,0.196,0.684,63.4
+Child slept under ITN,country,Ghana,12923,1438,50.7,24.26,24.96,-0.71,-2.33,0.91,0.972,0.91,1.038,2.8
+Child slept under ITN,country,Guinea,10414,863,31.1,33.71,34.97,-1.26,-3.74,1.22,0.964,0.896,1.037,3.6
+Child slept under ITN,country,Kenya,6916,541,49.2,6.54,7.12,-0.58,-1.87,0.7,0.918,0.763,1.105,8.2
+Child slept under ITN,country,Liberia,12723,600,37.3,36.19,36.64,-0.45,-2.97,2.07,0.988,0.922,1.059,1.2
+Child slept under ITN,country,Madagascar,23757,1546,67.7,7.32,9.53,-2.21,-3.8,-0.62,0.768,0.649,0.91,23.2
+Child slept under ITN,country,Malawi,6236,430,62.9,36.6,41.93,-5.33,-8.82,-1.84,0.873,0.8,0.952,12.7
+Child slept under ITN,country,Mali,26243,1267,72.6,29.24,28.98,0.26,-1.37,1.89,1.009,0.954,1.067,-0.9
+Child slept under ITN,country,Mauritania,9763,1181,12.4,0.59,1.04,-0.44,-1.13,0.25,0.572,0.197,1.66,42.8
+Child slept under ITN,country,Mozambique,13360,1132,51.0,39.39,40.01,-0.62,-3.45,2.21,0.984,0.917,1.057,1.6
+Child slept under ITN,country,Niger,4605,206,86.2,28.85,30.71,-1.86,-6.93,3.21,0.939,0.795,1.11,6.1
+Child slept under ITN,country,Nigeria,32249,2513,42.4,40.86,41.23,-0.37,-1.88,1.14,0.991,0.955,1.028,0.9
+Child slept under ITN,country,Rwanda,11008,1482,64.0,3.72,4.95,-1.23,-2.12,-0.34,0.751,0.62,0.91,24.9
+Child slept under ITN,country,Senegal,42012,1740,53.1,1.4,1.6,-0.2,-0.54,0.14,0.875,0.697,1.099,12.5
+Child slept under ITN,country,Sierra Leone,6477,336,43.5,51.81,53.49,-1.68,-4.29,0.92,0.969,0.922,1.017,3.1
+Child slept under ITN,country,Tanzania,23762,1632,60.0,10.6,10.77,-0.17,-1.19,0.86,0.984,0.894,1.083,1.6
+Child slept under ITN,country,Togo,6349,500,56.5,39.27,42.59,-3.32,-5.77,-0.87,0.922,0.868,0.979,7.8
+Child slept under ITN,country,Uganda,26262,1751,61.2,27.65,29.7,-2.05,-3.48,-0.62,0.931,0.886,0.978,6.9

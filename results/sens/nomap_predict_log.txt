@@ -1,0 +1,2 @@
+{'model': 'lightgbm', 'features': 'without MAP layers', 'n_features': 40, 'cv_auc': 0.8559320415420719, 'temporal_auc': 0.7810909308580624}
+{'model': 'logistic', 'features': 'without MAP layers', 'n_features': 40, 'cv_auc': 0.8227611939419276, 'temporal_auc': 0.7182512590584832}

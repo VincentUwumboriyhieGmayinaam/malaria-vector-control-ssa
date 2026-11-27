@@ -1,0 +1,7 @@
+feature_set,validation,model,n,prevalence,auc,pr_auc,brier,mean_pred,secs
+main,cluster_5fold,logistic,382482,0.243,0.831,0.57,0.137,0.243,57.0
+main,cluster_5fold,lightgbm,382482,0.243,0.86,0.637,0.126,0.237,122.0
+main,leave_one_country_out,lightgbm,382482,0.243,0.805,0.524,0.145,0.235,
+main,temporal_train<=2017_test>=2018,lightgbm,144422,0.223,0.784,0.454,0.146,0.195,
+main,temporal_train<=2017_test>=2018,logistic,144422,0.223,0.746,0.414,0.158,0.164,
+sensitivity_pfpr_survey_year,cluster_5fold,logistic,382482,0.243,0.833,0.583,0.136,0.243,60.0

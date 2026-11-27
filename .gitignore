@@ -1,0 +1,30 @@
+# DHS/MIS microdata and derived data must never be committed (DHS terms of use)
+data/*
+!data/README.md
+work/
+*.parquet
+*.dta
+*.dta.zip
+*.csv.gz
+*.sav
+*.DAT
+*.DCT
+*.zip
+*.gpkg
+*.shp
+*.npz
+*.pkl
+models/
+**/oof_predictions*
+**/test_predictions*
+report_content.json
+
+# Python / Node / OS
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*

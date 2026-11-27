@@ -1,0 +1,44 @@
+feature,label,mean_abs_shap,rank
+pfpr_2_10_lag5,PfPR 2-10 five years before survey,0.6795276440248945,1
+country,Country,0.6056163039081935,2
+altitude_m,Altitude,0.24921068783594827,3
+child_age_months,Child age (months),0.23874531535229596,4
+wealth_quintile,Wealth quintile,0.20353478314281126,5
+aridity_index,Aridity index,0.11782231234975878,6
+nightlights,Night-time lights,0.11465480673110895,7
+rainfall_mm,Annual rainfall,0.08328786479238602,8
+mother_education,Mother's education,0.07863163759437981,9
+mother_age,Mother's age,0.0767476652939079,10
+temp_mean_c,Mean temperature,0.07652141789274783,11
+lst_c,Land surface temperature,0.07050507027329271,12
+survey_year,Survey year,0.06856636708367846,13
+mother_parity,Mother's parity,0.0685372752903738,14
+hh_irs_12m,IRS in last 12 months,0.0651077439907406,15
+human_footprint,Human footprint,0.06362775202271448,16
+pfpr_2_10_2000,PfPR 2-10 in 2000 (baseline transmission),0.06319617297027054,17
+improved_toilet,Improved sanitation,0.06292909961954772,18
+interview_month,Interview month,0.06207263923177644,19
+temp_diurnal_range_c,Diurnal temperature range,0.061576002399792315,20
+wet_days,Wet days,0.059566324925250866,21
+hh_itn_access,Household ITN access,0.05444774724196697,22
+rainfall_mm_lag5,Rainfall 5 yrs before,0.05103391430085017,23
+improved_water,Improved water,0.04949091731588878,24
+travel_time_city_min,Travel time to city,0.04876312620549259,25
+urban,Urban residence,0.04840331927755076,26
+improved_floor,Finished floor,0.04824616872149547,27
+electricity,Electricity,0.04472562570548926,28
+pop_density,Population density,0.04372408847133726,29
+evi,Vegetation index (EVI),0.04328441518044016,30
+irrigation,Irrigation,0.040129703691316895,31
+hh_head_age,Household head age,0.03794387572424436,32
+survey_type,Survey type (DHS/MIS),0.03713655484864551,33
+pf_incidence_2000,Pf incidence 2000,0.03693061939145843,34
+hh_children_u5,Children <5 in household,0.03313102270075665,35
+hh_members,Household size,0.027217014719093813,36
+child_sex_male,Male child,0.023936005568013057,37
+slept_under_itn,Child slept under ITN,0.0231450635876432,38
+improved_roof,Finished roof,0.017121795883174924,39
+clean_fuel,Clean cooking fuel,0.01455899374616802,40
+improved_wall,Finished walls,0.008964352699234185,41
+hh_head_male,Male household head,0.007454254553274883,42
+hh_has_itn,Household owns ITN,0.002032945633539588,43
